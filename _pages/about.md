@@ -10,12 +10,12 @@ redirect_from:
 
 <style>
   .hm {
-    --hm-accent: #2f6fb0;
+    --hm-accent: #2c5d8f;
     --hm-sub: #555;
     --hm-card-bg: #fff;
     --hm-line: rgba(0, 0, 0, 0.08);
-    --hm-chip-bg: rgba(47, 111, 176, 0.08);
-    --hm-box-bg: rgba(47, 111, 176, 0.05);
+    --hm-chip-bg: rgba(44, 93, 143, 0.08);
+    --hm-box-bg: rgba(44, 93, 143, 0.05);
   }
   html[data-theme="dark"] .hm {
     --hm-accent: #7fb2e5;
@@ -52,17 +52,13 @@ redirect_from:
   a.hm-card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12); }
   .hm-head {
     display: flex; align-items: center; gap: 0.6em;
-    padding: 1.05em 1em; color: #fff; font-weight: 700; font-size: 1.02em; letter-spacing: 0.01em;
+    padding: 0.95em 1em 0.2em; font-weight: 700; font-size: 1.02em; color: var(--hm-accent);
   }
   .hm-num {
-    font-size: 0.78em; font-weight: 800; padding: 0.15em 0.5em; border-radius: 6px;
-    background: rgba(255, 255, 255, 0.22); font-variant-numeric: tabular-nums;
+    font-size: 0.75em; font-weight: 800; padding: 0.15em 0.5em; border-radius: 6px;
+    background: var(--hm-chip-bg); color: var(--hm-accent); font-variant-numeric: tabular-nums;
   }
-  .hm-c1 { background: linear-gradient(135deg, #d9534f, #e8913d); }
-  .hm-c2 { background: linear-gradient(135deg, #3b7cc0, #5bb0d8); }
-  .hm-c3 { background: linear-gradient(135deg, #3b7cc0, #5aa6a0); }
-  .hm-c4 { background: linear-gradient(135deg, #7a6bb8, #a58ad0); }
-  .hm-card-body { padding: 0.75em 0.9em 0.85em; }
+  .hm-card-body { padding: 0.35em 1em 1em; }
   .hm-card-body span { display: block; font-size: 0.85em; line-height: 1.45; color: var(--hm-sub); }
   .hm-more { margin-top: 0.8em; font-size: 0.9em; }
 
@@ -93,7 +89,7 @@ redirect_from:
     I am also interested in what has driven the recent change in <b>Arctic amplification</b>.
   </p>
   <p>
-    Currently, I am a postdoctoral researcher at RCAST, The University of Tokyo, working with Prof. Yu Kosaka.
+    Currently, I am a project researcher at RCAST, The University of Tokyo, working with Prof. Yu Kosaka.
     I received my Ph.D. in Atmospheric Sciences from Kongju National University.
   </p>
 </div>
@@ -102,19 +98,19 @@ redirect_from:
 <h2>Research Interests</h2>
 <div class="hm-cards">
   <a class="hm-card" href="/research/#heatwaves">
-    <div class="hm-head hm-c1"><span class="hm-num">01</span>Extreme Events</div>
+    <div class="hm-head"><span class="hm-num">01</span>Extreme Events</div>
     <div class="hm-card-body"><span>Heatwaves and compound extremes driven by large-scale teleconnections.</span></div>
   </a>
   <a class="hm-card" href="/research/#arctic">
-    <div class="hm-head hm-c2"><span class="hm-num">02</span>Arctic Amplification</div>
+    <div class="hm-head"><span class="hm-num">02</span>Arctic Amplification</div>
     <div class="hm-card-body"><span>Mechanisms behind the recent change in Arctic warming.</span></div>
   </a>
   <a class="hm-card" href="/research/#reanalysis">
-    <div class="hm-head hm-c3"><span class="hm-num">03</span>Regional Reanalysis</div>
+    <div class="hm-head"><span class="hm-num">03</span>Regional Reanalysis</div>
     <div class="hm-card-body"><span>Evaluating precipitation and heavy rainfall in the RRJ-ClimCORE regional reanalysis.</span></div>
   </a>
   <a class="hm-card" href="/research/#air-pollution">
-    <div class="hm-head hm-c4"><span class="hm-num">04</span>Air Pollution</div>
+    <div class="hm-head"><span class="hm-num">04</span>Air Pollution</div>
     <div class="hm-card-body"><span>Remote climate drivers of severe particulate-matter episodes in Korea.</span></div>
   </a>
 </div>

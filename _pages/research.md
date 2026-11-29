@@ -7,10 +7,10 @@ author_profile: true
 
 <style>
   .rs {
-    --rs-accent: #2f6fb0;
+    --rs-accent: #2c5d8f;
     --rs-text-sub: #555;
-    --rs-chip-bg: rgba(47, 111, 176, 0.08);
-    --rs-chip-border: rgba(47, 111, 176, 0.25);
+    --rs-chip-bg: rgba(44, 93, 143, 0.08);
+    --rs-chip-border: rgba(44, 93, 143, 0.25);
     --rs-line: rgba(0, 0, 0, 0.08);
     --rs-fig-bg: #fff;
   }
@@ -61,7 +61,7 @@ author_profile: true
   .rs-badge {
     display: inline-block; font-size: 0.62em; font-weight: 700; vertical-align: middle;
     padding: 0.2em 0.6em; margin-left: 0.4em; border-radius: 999px;
-    background: #e8a33d; color: #fff; letter-spacing: 0.03em;
+    background: transparent; color: var(--rs-accent); border: 1px solid var(--rs-chip-border); letter-spacing: 0.03em;
   }
 
   /* 논문 링크 칩 */
