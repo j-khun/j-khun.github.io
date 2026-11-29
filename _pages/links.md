@@ -35,6 +35,7 @@ author_profile: true
   <div class="lk-item"><span class="lk-name"><a href="https://www.miroc-gcm.jp/d4PDF/design_en.html">d4PDF</a></span><span class="lk-desc">Large-ensemble climate experiments</span></div>
   <div class="lk-item"><span class="lk-name"><a href="https://cds.climate.copernicus.eu/datasets">ERA5</a></span><span class="lk-desc">Copernicus Climate Data Store</span></div>
   <div class="lk-item"><span class="lk-name"><a href="https://psl.noaa.gov/data/gridded/data.cpc.globalprecip.html">CPC Precipitation</a></span><span class="lk-desc">NOAA PSL gridded data</span></div>
+  <div class="lk-item"><span class="lk-name"><a href="https://www.climate-resource.com/tools/esm-model/cmip7-availability">CMIP7 Availability</a></span><span class="lk-desc">CMIP7 model data availability (Climate Resource)</span></div>
 </div>
 
 ## 🌦️ Labs
