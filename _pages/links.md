@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Links"
+title: "🔗 Links"
 permalink: /links/
 author_profile: true
 ---
@@ -20,7 +20,7 @@ author_profile: true
   @media (max-width: 600px) { .lk-item { grid-template-columns: 1fr; gap: 0.1em; } }
 </style>
 
-## Projects
+## 📋 Projects
 
 <div class="lk-group">
   <div class="lk-item"><span class="lk-name"><a href="https://hotspot3.aori.u-tokyo.ac.jp/en/">Hotspot3</a></span><span class="lk-desc">hotspot3.aori.u-tokyo.ac.jp</span></div>
@@ -28,7 +28,7 @@ author_profile: true
   <div class="lk-item"><span class="lk-name"><a href="https://climcore.rcast.u-tokyo.ac.jp/en/">RRJ-ClimCORE</a></span><span class="lk-desc">climcore.rcast.u-tokyo.ac.jp</span></div>
 </div>
 
-## Data
+## 📊 Data
 
 <div class="lk-group">
   <div class="lk-item"><span class="lk-name">JRA-3Q</span><span class="lk-desc"><a href="https://jra.kishou.go.jp/JRA-3Q/index_en.html">Info</a><a href="https://gdex.ucar.edu/datasets/d640000/">Download (NCAR GDEX)</a></span></div>
@@ -37,7 +37,7 @@ author_profile: true
   <div class="lk-item"><span class="lk-name"><a href="https://psl.noaa.gov/data/gridded/data.cpc.globalprecip.html">CPC Precipitation</a></span><span class="lk-desc">NOAA PSL gridded data</span></div>
 </div>
 
-## Labs
+## 🌦️ Labs
 
 <div class="lk-sub">The University of Tokyo</div>
 <div class="lk-group">
@@ -51,7 +51,7 @@ author_profile: true
   <div class="lk-item"><span class="lk-name"><a href="http://atmdyn.org/">Prof. Joowan Kim</a></span><span class="lk-desc">ADL, KNU</span></div>
 </div>
 
-## Societies &amp; Institutes
+## ✅ Societies &amp; Institutes
 
 <div class="lk-group">
   <div class="lk-item"><span class="lk-name"><a href="https://www.komes.or.kr:50000/">KMS</a></span><span class="lk-desc">Korean Meteorological Society</span></div>

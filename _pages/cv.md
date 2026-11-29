@@ -28,9 +28,9 @@ redirect_from:
   }
 </style>
 
-<a class="cv-dl" href="/assets/CV_JeongHun_Kim_250729.pdf">Download full CV (PDF)</a>
+<a class="cv-dl" href="/assets/CV_JeongHun_Kim_250729.pdf">📎 Download full CV (PDF)</a>
 
-## Work Experience
+## 🧑‍💻 Work Experience
 
 <div class="cv-list">
   <div class="cv-item">
@@ -59,7 +59,7 @@ redirect_from:
   </div>
 </div>
 
-## Research Visits
+## ✈️ Research Visits
 
 <div class="cv-list">
   <div class="cv-item">
@@ -80,7 +80,7 @@ redirect_from:
   </div>
 </div>
 
-## Education
+## 📚 Education
 
 <div class="cv-list">
   <div class="cv-item">
@@ -116,7 +116,7 @@ redirect_from:
   </div>
 </div>
 
-## Awards
+## 🏆 Awards
 
 <div class="cv-list">
   <div class="cv-item">
