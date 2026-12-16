@@ -29,7 +29,7 @@ author_profile: true
     max-width: 760px;
     margin-top: 0.75em;
   }
-  .activity-photos figure { margin: 0; }
+  .activity-photos figure { margin: 0; display: block; }
   .activity-photo {
     display: block;
     width: 100%;
@@ -43,8 +43,11 @@ author_profile: true
     font-size: 0.85em;
     color: #666;
     margin: 0.4em 0 0;
+    padding: 0;
+    width: 100%;
     text-align: center;
     line-height: 1.35;
+    text-wrap: balance;   /* 두 줄이 되면 줄 길이를 고르게 나눔 */
   }
   @media (max-width: 480px) {
     .activity-photos { grid-template-columns: 1fr; }
