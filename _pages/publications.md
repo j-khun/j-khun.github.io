@@ -69,16 +69,17 @@ author_profile: true
 
 ---
 
-## In revision & in preparation
+## Accepted, in revision & in preparation
 
 <ul class="publications">
   <li>
-    <span class="pub-title">European Heatwaves Aggravated by Recent Summer Arctic Changes</span>
-    <span class="pub-meta">Noh et al. (in revision) <span class="pub-link"><a href="https://doi.org/10.21203/rs.3.rs-9416442/v1">Link</a></span></span>
+    <span class="pub-title">Regional Amplification of the Silk Road Pattern at Intraseasonal Timescales: Roles of the Iranian Plateau and the Asian Summer Monsoon</span>
+    <span class="pub-meta">D. Chong, <b>J. H. Kim</b>, E. Noh, &amp; J. Kim*</span>
+    <span class="pub-venue">Journal of Geophysical Research: Atmospheres</span> (accepted)
   </li>
   <li>
-    <span class="pub-title">Regional Amplification of the Silk Road Pattern: Roles of the Iranian Plateau and the Asian Summer Monsoon</span>
-    <span class="pub-meta">Chong et al. (in revision)</span>
+    <span class="pub-title">European Heatwaves Aggravated by Recent Summer Arctic Changes</span>
+    <span class="pub-meta">Noh et al. (in revision) <span class="pub-link"><a href="https://doi.org/10.21203/rs.3.rs-9416442/v1">Link</a></span></span>
   </li>
 </ul>
 
