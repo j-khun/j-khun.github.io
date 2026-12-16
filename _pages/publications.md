@@ -69,7 +69,7 @@ author_profile: true
 
 ---
 
-## Accepted, in revision & in preparation
+## Accepted, in revision & submitted
 
 <ul class="publications">
   <li>
@@ -80,6 +80,10 @@ author_profile: true
   <li>
     <span class="pub-title">European Heatwaves Aggravated by Recent Summer Arctic Changes</span>
     <span class="pub-meta">Noh et al. (in revision) <span class="pub-link"><a href="https://doi.org/10.21203/rs.3.rs-9416442/v1">Link</a></span></span>
+  </li>
+  <li>
+    <span class="pub-title">Sea Ice Retreat Favors Warm-Core Winter Cyclones in the Atlantic Arctic</span>
+    <span class="pub-meta">J. Park, Y. Lee, <b>J. H. Kim</b>*, &amp; M. K. Kim* (submitted)</span>
   </li>
 </ul>
 
