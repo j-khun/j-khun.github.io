@@ -27,11 +27,19 @@
 - year: 2026
   meetings:
     - title: "2026.12. AGU (San Francisco, U.S.)"
-      hidden: true
       talks:
-        - type: Oral
+        - type: Poster
           title: "Compound Hot-Dry Extremes over Eurasia Modulated by the Eurasian Summertime Intraseasonal Oscillation (ESISO)"
           authors: "Jeong-Hun Kim*, Yu Kosaka, Joowan Kim"
+      photos:
+        - src: /images/Activity_photo/2612_AGU/AGU2026_poster.jpg
+          caption: "Poster presentation at AGU 2026, San Francisco, Dec 2026"
+        - src: /images/Activity_photo/2612_AGU/AGU2026_NCAR.jpg
+          caption: "With Dr. Mijeong Park (NCAR) and Eojin Lee, Dec 2026"
+        - src: /images/Activity_photo/2612_AGU/AGU2026_dinner.jpg
+          caption: "Dinner with Prof. Qinghua Ding (UCSB) and early-career researchers, Dec 2026"
+        - src: /images/Activity_photo/2612_AGU/AGU2026_lunch.jpg
+          caption: "Lunch with Prof. Muyin Wang (NOAA/PMEL), Dec 2026"
 
     - title: "2026.11. A3 Foresight Program Joint Workshop (Guangzhou, China)"
       talks:
